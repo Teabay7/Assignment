@@ -193,9 +193,9 @@ Include:
 !\\\\\\\[Representative Table](images/rep\\\\\\\_table.png) -  Example below
 ```
 
-!\[Table Description](image.png)
+![Table Description](image.png)
 
-!\[new picture]("C:\\Users\\user\\Documents\\30 days challenge\\Assignments\\pix.png")
+![new picture]("C:\\Users\\user\\Documents\\30 days challenge\\Assignments\\pix.png")
 
 ### 3\. Business Recommendations
 
