@@ -195,7 +195,7 @@ Include:
 
 ![Table Description](image.png)
 
-![new picture]("C:\\Users\\user\\Documents\\30 days challenge\\Assignments\\pix.png")
+![new picture](pix.png)
 
 ### 3\. Business Recommendations
 
